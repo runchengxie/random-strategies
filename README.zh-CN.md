@@ -27,6 +27,7 @@ uv run --locked python research.py --demo --output "$env:DATA_ROOT/random-strate
 使用外部 CSV 时，将 `--demo` 换为 `--input`。
 [数据契约](docs/contracts.zh-CN.md)说明输入字段和输出含义。
 [研究流程](docs/research.zh-CN.md)说明证据与隐私边界。
+[实验索引](docs/experiments/index.zh-CN.md)列出方法、证据阶段和待解决问题。
 [开发与 CI](docs/development.zh-CN.md)列出验证命令。
 
 聊天原文、来源身份、图片、私有行情和真实研究结果放在仓库外。公开 CI 只用合成数据。
