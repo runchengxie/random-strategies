@@ -78,7 +78,7 @@ def evaluate(rows: list[Observation]) -> list[dict]:
         refill = [r for r in ranked if r.symbol not in excluded][:count]
         complete = all(r.forward_return is not None for r in group)
         benchmark = (
-            sum(r.forward_return for r in group if r.forward_return is not None) / len(group)
+            math.fsum(r.forward_return for r in group if r.forward_return is not None) / len(group)
             if complete
             else None
         )
@@ -89,7 +89,7 @@ def evaluate(rows: list[Observation]) -> list[dict]:
         ]:
             missing = sum(r.forward_return is None for r in selected)
             reference = (
-                sum(r.forward_return / count for r in selected if r.forward_return is not None)
+                math.fsum(r.forward_return / count for r in selected if r.forward_return is not None)
                 if not missing
                 else None
             )
