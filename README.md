@@ -1,2 +1,36 @@
-# random-strategies
-Independent, reproducible quantitative research experiments with synthetic public examples and private external data.
+# Random Strategies
+
+[简体中文](README.zh-CN.md)
+
+Independent quantitative research experiments, with reproducible synthetic examples.
+Ideas may start in conversations, papers or observations. Each experiment defines its own
+hypothesis and records its assumptions before examining results.
+
+## Run the demo
+
+Install Python 3.11+ and [uv](https://docs.astral.sh/uv/), then run:
+
+```sh
+uv sync --locked
+uv run --locked python research.py --demo --output "$DATA_ROOT/random-strategies/demo-001"
+```
+
+Set `DATA_ROOT` to an absolute directory outside the checkout. The command creates a new
+output directory containing `daily.csv` and `receipt.json`. It refuses to overwrite results.
+The demo uses fictional securities and generated returns.
+
+## Current experiment
+
+The fixed-filter experiment compares a top-quintile total-reversal basket with two variants
+that exclude the highest past intraday-return quintile. One variant holds removed weights
+in cash; the other refills the basket to the original position count. It preserves missing
+prices and execution-risk counts. Outputs are price-reference diagnostics, not account returns.
+
+Use your own external CSV with `--input` instead of `--demo`.
+[Input and output contracts](docs/contracts.md) describe the required fields.
+[Research workflow](docs/research.md) explains evidence, privacy and experiment records.
+[Development and CI](docs/development.md) lists validation commands and limits.
+
+Raw conversations, source identities, images, private market data and real research results
+stay outside this repository. Public CI runs synthetic examples only. No messaging-client
+connection, key acquisition, broker connection or order execution is included.
