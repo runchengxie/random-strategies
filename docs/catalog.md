@@ -32,3 +32,7 @@ No custom domain is required. The intended URL is
 A merge, successful workflow and reachable deployed site are distinct checks. Preserve source
 revision and actual deployment evidence in external task records. Private research remains external
 regardless of repository or website visibility. See the [GitHub Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+
+## Appearance
+
+The header offers System, Light and Dark appearance settings. System follows the browser preference. A manual choice is saved in local browser storage when available and applied before the page is painted. Language and research facts stay unchanged.

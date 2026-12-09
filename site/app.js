@@ -29,6 +29,7 @@ import {filterEntries, localized, normalizeLocale} from "./catalog-core.mjs";
       document.querySelectorAll("[data-i18n]").forEach((element) => {
         element.textContent = strings[element.dataset.i18n] || locales.en[element.dataset.i18n];
       });
+      for (const option of node("theme").options) option.textContent = strings["theme_" + option.value];
       node("language").textContent = locale === "en" ? "简体中文" : "English";
       node("guide").href = catalog.repository + "/blob/main/docs/research" + (locale === "zh-CN" ? ".zh-CN" : "") + ".md";
       options("topic", strings.topics); options("stage", strings.stages);

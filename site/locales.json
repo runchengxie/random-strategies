@@ -17,13 +17,25 @@
     "source": "Source repository",
     "guide": "Research workflow",
     "footer": "Research diagnostics. Account performance has not been established.",
-    "topics": {"return_signals": "Return signals", "liquidity": "Liquidity", "fundamentals": "Fundamentals"},
-    "stages": {"synthetic_verified": "Synthetic checks", "protocol": "Protocol", "data_readiness": "Data readiness"},
+    "topics": {
+      "return_signals": "Return signals",
+      "liquidity": "Liquidity",
+      "fundamentals": "Fundamentals"
+    },
+    "stages": {
+      "synthetic_verified": "Synthetic checks",
+      "protocol": "Protocol",
+      "data_readiness": "Data readiness"
+    },
     "stage_details": {
       "synthetic_verified": "Public code and synthetic tests are available. This does not validate market alpha.",
       "protocol": "A method is documented. No runner or market evidence is published here.",
       "data_readiness": "Data requirements are documented. No strategy is implemented here."
-    }
+    },
+    "theme": "Appearance",
+    "theme_system": "System",
+    "theme_light": "Light",
+    "theme_dark": "Dark"
   },
   "zh-CN": {
     "catalog": "研究目录",
@@ -43,12 +55,24 @@
     "source": "源码仓库",
     "guide": "研究流程",
     "footer": "当前产物用于研究诊断，尚未确认账户业绩。",
-    "topics": {"return_signals": "收益信号", "liquidity": "流动性", "fundamentals": "基本面"},
-    "stages": {"synthetic_verified": "合成检查", "protocol": "检验方案", "data_readiness": "数据准备"},
+    "topics": {
+      "return_signals": "收益信号",
+      "liquidity": "流动性",
+      "fundamentals": "基本面"
+    },
+    "stages": {
+      "synthetic_verified": "合成检查",
+      "protocol": "检验方案",
+      "data_readiness": "数据准备"
+    },
     "stage_details": {
       "synthetic_verified": "已提供公开代码和合成测试，尚未证明市场收益。",
       "protocol": "已记录检验方法，尚未在这里提供运行器或市场证据。",
       "data_readiness": "已记录数据要求，尚未在这里实现策略。"
-    }
+    },
+    "theme": "外观",
+    "theme_system": "跟随系统",
+    "theme_light": "浅色",
+    "theme_dark": "深色"
   }
 }
