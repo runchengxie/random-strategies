@@ -33,5 +33,7 @@ uv run --locked python research.py --demo --output "$env:DATA_ROOT/random-strate
 [实验索引](docs/experiments/index.zh-CN.md)列出方法、证据阶段和待解决问题。
 [开发与 CI](docs/development.zh-CN.md)列出验证命令。
 
+[实验回执与影子跟踪](docs/runs.zh-CN.md)说明输入快照、冻结模拟计划和后续参考价观察。
+
 聊天原文、来源身份、图片、私有行情和真实研究结果放在仓库外。公开 CI 只用合成数据。
 项目没有连接聊天客户端、获取密钥、连接券商或执行订单的功能。
