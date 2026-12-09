@@ -36,6 +36,9 @@ Use your own external CSV with `--input` instead of `--demo`.
 [Experiment index](docs/experiments/index.md) lists protocols, evidence stages and open questions.
 [Development and CI](docs/development.md) lists validation commands and limits.
 
+[Run receipts and shadow tracking](docs/runs.md) describes input snapshots, frozen paper plans
+and later reference-price checkpoints.
+
 Raw conversations, source identities, images, private market data and real research results
 stay outside this repository. Public CI runs synthetic examples only. No messaging-client
 connection, key acquisition, broker connection or order execution is included.
