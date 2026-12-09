@@ -35,7 +35,14 @@
     "theme": "Appearance",
     "theme_system": "System",
     "theme_light": "Light",
-    "theme_dark": "Dark"
+    "theme_dark": "Dark",
+    "method": "Method",
+    "public_evidence": "Public evidence",
+    "stop_condition": "Stop condition",
+    "unspecified": "Not specified",
+    "back": "Back to catalog",
+    "full_method": "Full method and contracts on GitHub",
+    "detail_error": "Interactive translation is unavailable. The English entry remains readable."
   },
   "zh-CN": {
     "catalog": "研究目录",
@@ -73,6 +80,13 @@
     "theme": "外观",
     "theme_system": "跟随系统",
     "theme_light": "浅色",
-    "theme_dark": "深色"
+    "theme_dark": "深色",
+    "method": "检验方法",
+    "public_evidence": "公开证据",
+    "stop_condition": "停止研究的条件",
+    "unspecified": "尚未说明",
+    "back": "返回研究目录",
+    "full_method": "前往 GitHub 查看完整方法与契约",
+    "detail_error": "交互翻译暂不可用，仍可阅读英文条目。"
   }
 }

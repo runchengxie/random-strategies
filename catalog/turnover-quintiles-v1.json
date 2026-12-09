@@ -2,9 +2,36 @@
   "id": "turnover-quintiles-v1",
   "topic": "liquidity",
   "stage": "protocol",
-  "title": {"en": "Low-turnover quintiles", "zh-CN": "低换手五分组"},
-  "summary": {"en": "Study turnover rankings with fixed size and traded-amount comparisons.", "zh-CN": "研究换手率排序，固定比较市值与成交额条件。"},
-  "question": {"en": "What remains after size, industry and recent-price controls?", "zh-CN": "控制市值、行业和近期走势后，还保留多少信息？"},
-  "next_step": {"en": "Check historical membership, common samples and execution scope.", "zh-CN": "核对历史行业成员、共同样本和执行范围。"},
-  "docs": {"en": "docs/experiments/turnover.md", "zh-CN": "docs/experiments/turnover.zh-CN.md"}
+  "title": {
+    "en": "Low-turnover quintiles",
+    "zh-CN": "低换手五分组"
+  },
+  "summary": {
+    "en": "Study turnover rankings with fixed size and traded-amount comparisons.",
+    "zh-CN": "研究换手率排序，固定比较市值与成交额条件。"
+  },
+  "question": {
+    "en": "What remains after size, industry and recent-price controls?",
+    "zh-CN": "控制市值、行业和近期走势后，还保留多少信息？"
+  },
+  "next_step": {
+    "en": "Check historical membership, common samples and execution scope.",
+    "zh-CN": "核对历史行业成员、共同样本和执行范围。"
+  },
+  "docs": {
+    "en": "docs/experiments/turnover.md",
+    "zh-CN": "docs/experiments/turnover.zh-CN.md"
+  },
+  "method": {
+    "en": "Freeze a trailing turnover window and future holding interval. Compare quintiles on common samples before and after size, industry and recent-price controls.",
+    "zh-CN": "先固定历史换手窗口和未来持有区间，在共同样本上比较五分组，再加入市值、行业和近期走势控制。"
+  },
+  "public_evidence": {
+    "en": "A public protocol defines controls and execution questions. No turnover runner or market result is published.",
+    "zh-CN": "已公开检验方案、控制变量和执行问题，尚未公开换手率运行器或市场结果。"
+  },
+  "stop_condition": {
+    "en": "Pause if turnover units or historical membership cannot be reconciled. Do not generalize a result that disappears across cohorts or controls.",
+    "zh-CN": "换手率单位或历史成员无法对齐时暂停检验。结果若在不同样本或控制条件下消失，保留该限制。"
+  }
 }

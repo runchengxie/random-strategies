@@ -57,6 +57,7 @@ class CatalogTests(unittest.TestCase):
                     "locales.json",
                     ".nojekyll",
                     "theme.js",
+                    "entries",
                 },
             )
             html = (output / "index.html").read_text(encoding="utf-8")
@@ -66,7 +67,34 @@ class CatalogTests(unittest.TestCase):
             self.assertEqual(data["schema"], "random-strategies.catalog.v1")
             self.assertEqual(data["entries"][0]["id"], "example-v1")
             self.assertEqual(data["entries"][0]["title"]["zh-CN"], "示例")
+            detail = (output / "entries/example-v1/index.html").read_text(encoding="utf-8")
+            self.assertIn('src="../../theme.js"', detail)
+            self.assertIn('href="../../styles.css"', detail)
+            self.assertIn('data-entry-id="example-v1"', detail)
+            self.assertIn("&lt;script&gt;", detail)
+            self.assertNotIn("<script>alert", detail)
+            self.assertIn("Not specified", detail)
+            self.assertIn('href="entries/example-v1/"', html)
             self.assertNotEqual(self.run_build(catalog, output).returncode, 0)
+
+    def test_detail_fields_are_localized_and_escaped(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            catalog = root / "catalog"
+            catalog.mkdir()
+            item = self.entry()
+            for field in ["method", "public_evidence", "stop_condition"]:
+                item[field] = {"en": "Public <b>text</b>", "zh-CN": "公开说明"}
+            (catalog / "example.json").write_text(json.dumps(item), encoding="utf-8")
+            result = self.run_build(catalog, root / "site")
+            self.assertEqual(result.returncode, 0, result.stderr)
+            detail = (root / "site/entries/example-v1/index.html").read_text(encoding="utf-8")
+            self.assertIn("Public &lt;b&gt;text&lt;/b&gt;", detail)
+            self.assertNotIn("Public <b>", detail)
+            item["method"] = {"zh-CN": "missing English"}
+            (catalog / "example.json").write_text(json.dumps(item), encoding="utf-8")
+            self.assertNotEqual(self.run_build(catalog, root / "invalid").returncode, 0)
+            self.assertFalse((root / "invalid").exists())
 
     def test_rejects_private_fields_before_creating_output(self):
         with tempfile.TemporaryDirectory() as temp:

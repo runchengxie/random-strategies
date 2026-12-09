@@ -46,3 +46,9 @@ footer { border-top:1px solid var(--line); margin-top:64px!important; padding:24
 .theme-control { display:flex; align-items:center; gap:7px; }
 .theme-control select { width:auto; margin:0; padding:8px; font-size:14px; }
 @media(max-width:580px) { .topbar { flex-wrap:wrap; gap:16px; } nav { width:100%; justify-content:space-between; } }
+
+.entry-page { max-width:850px; }
+.entry-page .hero { padding-bottom:32px; }
+.entry-section { border-top:1px solid var(--line); padding:25px 0; }
+.entry-section p { max-width:74ch; overflow-wrap:anywhere; }
+.entry-page h1 { overflow-wrap:anywhere; }

@@ -15,7 +15,8 @@ uv run --locked python -m http.server 8093 --directory "$DATA_ROOT/random-strate
 ```
 
 Use a new external output directory. Only `index.html`, `catalog.json`, `locales.json`, `app.js`,
-`styles.css`, `catalog-core.mjs` and `.nojekyll` are generated/copied. Files beside catalog entries are not published.
+`styles.css`, `catalog-core.mjs`, `theme.js` and `.nojekyll`, plus
+`entries/<id>/index.html`, are generated/copied. Files beside catalog entries are not published.
 The builder validates documentation targets and metadata schema before creating the output.
 It does not establish that the prose is safe to publish or that an experiment works in markets.
 
@@ -36,3 +37,11 @@ regardless of repository or website visibility. See the [GitHub Pages workflow d
 ## Appearance
 
 The header offers System, Light and Dark appearance settings. System follows the browser preference. A manual choice is saved in local browser storage when available and applied before the page is painted. Language and research facts stay unchanged.
+
+## Entry pages
+
+Cards link to stable `entries/<id>/` pages. Each page shows the question, method, public
+evidence, stop condition and next evidence requirement, with a link to the full source document.
+English remains readable without JavaScript. Language and appearance controls also work on these
+nested pages. The optional localized fields `method`, `public_evidence` and `stop_condition`
+extend `random-strategies.catalog.v1`; entries without them show Not specified.

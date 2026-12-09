@@ -2,9 +2,36 @@
   "id": "dividend-quality-v1",
   "topic": "fundamentals",
   "stage": "data_readiness",
-  "title": {"en": "Dividend sustainability", "zh-CN": "分红可持续性"},
-  "summary": {"en": "Define the event and statement history needed to study sustainable payouts.", "zh-CN": "明确研究持续派息所需的事件与财报历史。"},
-  "question": {"en": "Can announced payouts and later revisions be replayed as observed?", "zh-CN": "能否按当时观察到的版本回放分红公告和后续修订？"},
-  "next_step": {"en": "Reconcile proposal stages, completed payments and observation times.", "zh-CN": "关联方案进展、实际付款和观察时点。"},
-  "docs": {"en": "docs/experiments/dividends.md", "zh-CN": "docs/experiments/dividends.zh-CN.md"}
+  "title": {
+    "en": "Dividend sustainability",
+    "zh-CN": "分红可持续性"
+  },
+  "summary": {
+    "en": "Define the event and statement history needed to study sustainable payouts.",
+    "zh-CN": "明确研究持续派息所需的事件与财报历史。"
+  },
+  "question": {
+    "en": "Can announced payouts and later revisions be replayed as observed?",
+    "zh-CN": "能否按当时观察到的版本回放分红公告和后续修订？"
+  },
+  "next_step": {
+    "en": "Reconcile proposal stages, completed payments and observation times.",
+    "zh-CN": "关联方案进展、实际付款和观察时点。"
+  },
+  "docs": {
+    "en": "docs/experiments/dividends.md",
+    "zh-CN": "docs/experiments/dividends.zh-CN.md"
+  },
+  "method": {
+    "en": "Link proposal, approval and implementation records with observed statement vintages before defining a payout-stability test.",
+    "zh-CN": "先关联提案、批准和实施记录，再对齐实际观察到的财报版本，之后定义派息稳定性检验。"
+  },
+  "public_evidence": {
+    "en": "The public document specifies event linkage and vintage requirements. It does not provide a completed strategy or historical point-in-time dataset.",
+    "zh-CN": "公开文档说明事件关联与版本要求，尚未提供完整策略或可按当时信息回放的数据集。"
+  },
+  "stop_condition": {
+    "en": "Pause historical backtesting when observation times or revisions are unavailable. Keep unresolved events unknown and require payment evidence before treating them as paid.",
+    "zh-CN": "缺少观察时点或修订历史时，暂停历史回测。未解决的事件保留为未知，取得付款证据后再记为已支付。"
+  }
 }
