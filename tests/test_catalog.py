@@ -56,6 +56,7 @@ class CatalogTests(unittest.TestCase):
                     "catalog.json",
                     "locales.json",
                     ".nojekyll",
+                    "theme.js",
                 },
             )
             html = (output / "index.html").read_text(encoding="utf-8")

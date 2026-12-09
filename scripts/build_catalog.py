@@ -93,7 +93,7 @@ def main() -> None:
             "entries": entries,
         }
         (output / "catalog.json").write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
-        for name in ["styles.css", "app.js", "catalog-core.mjs", "locales.json"]:
+        for name in ["styles.css", "app.js", "catalog-core.mjs", "locales.json", "theme.js"]:
             shutil.copyfile(ROOT / "site" / name, output / name)
         (output / ".nojekyll").touch()
     except (ValueError, OSError, TypeError) as error:
