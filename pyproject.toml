@@ -1,0 +1,19 @@
+[project]
+name = "random-strategies"
+version = "0.1.0"
+description = "Independent quantitative research diagnostics with synthetic public examples"
+requires-python = ">=3.11"
+dependencies = []
+
+[dependency-groups]
+dev = ["ruff==0.14.14"]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
