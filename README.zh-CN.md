@@ -5,6 +5,9 @@
 这个项目保存独立定义的量化研究实验，并提供可运行的合成示例。
 线索可以来自讨论、论文或市场观察。每个实验先写清假设和口径，再查看结果。
 
+浏览[研究目录网站](https://runchengxie.github.io/random-strategies/)或[源码条目](catalog/README.zh-CN.md)。
+每个条目说明研究问题、公开证据阶段和下一步需要的证据。
+
 ## 运行示例
 
 安装 Python 3.11 及以上版本和 [uv](https://docs.astral.sh/uv/)，然后运行。

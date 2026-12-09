@@ -1,0 +1,10 @@
+{
+  "id": "dividend-quality-v1",
+  "topic": "fundamentals",
+  "stage": "data_readiness",
+  "title": {"en": "Dividend sustainability", "zh-CN": "分红可持续性"},
+  "summary": {"en": "Define the event and statement history needed to study sustainable payouts.", "zh-CN": "明确研究持续派息所需的事件与财报历史。"},
+  "question": {"en": "Can announced payouts and later revisions be replayed as observed?", "zh-CN": "能否按当时观察到的版本回放分红公告和后续修订？"},
+  "next_step": {"en": "Reconcile proposal stages, completed payments and observation times.", "zh-CN": "关联方案进展、实际付款和观察时点。"},
+  "docs": {"en": "docs/experiments/dividends.md", "zh-CN": "docs/experiments/dividends.zh-CN.md"}
+}

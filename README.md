@@ -6,6 +6,10 @@ Independent quantitative research experiments, with reproducible synthetic examp
 Ideas may start in conversations, papers or observations. Each experiment defines its own
 hypothesis and records its assumptions before examining results.
 
+Browse the [research catalog](https://runchengxie.github.io/random-strategies/) or its
+[source entries](catalog/README.md). Each entry shows its question, public evidence stage
+and next evidence requirement.
+
 ## Run the demo
 
 Install Python 3.11+ and [uv](https://docs.astral.sh/uv/), then run:

@@ -1,0 +1,10 @@
+{
+  "id": "turnover-quintiles-v1",
+  "topic": "liquidity",
+  "stage": "protocol",
+  "title": {"en": "Low-turnover quintiles", "zh-CN": "低换手五分组"},
+  "summary": {"en": "Study turnover rankings with fixed size and traded-amount comparisons.", "zh-CN": "研究换手率排序，固定比较市值与成交额条件。"},
+  "question": {"en": "What remains after size, industry and recent-price controls?", "zh-CN": "控制市值、行业和近期走势后，还保留多少信息？"},
+  "next_step": {"en": "Check historical membership, common samples and execution scope.", "zh-CN": "核对历史行业成员、共同样本和执行范围。"},
+  "docs": {"en": "docs/experiments/turnover.md", "zh-CN": "docs/experiments/turnover.zh-CN.md"}
+}
