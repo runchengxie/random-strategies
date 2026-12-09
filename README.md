@@ -34,4 +34,3 @@ Use your own external CSV with `--input` instead of `--demo`.
 Raw conversations, source identities, images, private market data and real research results
 stay outside this repository. Public CI runs synthetic examples only. No messaging-client
 connection, key acquisition, broker connection or order execution is included.
-Independent, reproducible quantitative research experiments with synthetic public examples and private external data.
