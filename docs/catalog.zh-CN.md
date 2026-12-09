@@ -13,7 +13,8 @@ uv run --locked python -m http.server 8093 --directory "$env:DATA_ROOT/random-st
 ```
 
 输出应使用仓库外的新目录。生成或复制的文件只有 `index.html`、`catalog.json`、`locales.json`、
-`app.js`、`styles.css`、`catalog-core.mjs` 和 `.nojekyll`，条目旁的其他文件不会发布。
+`app.js`、`styles.css`、`catalog-core.mjs`、`theme.js` 和 `.nojekyll`，
+以及 `entries/<id>/index.html`。条目旁的其他文件不会发布。
 生成器先校验文档目标和元数据，再创建输出目录。检查通过无法证明文字适合公开或实验具有市场收益。
 
 CI 在 Windows、Linux 和 Python 3.11、3.13 上检验构建及拒绝边界。
@@ -30,3 +31,10 @@ artifact 保留一天。仓库 Pages 设置需要选择自定义 Actions 工作�
 ## 外观
 
 页头可选择跟随系统、浅色或深色。跟随系统会响应浏览器的颜色偏好。浏览器允许本地存储时，网页会保存手动选择，并在显示页面前应用。外观设置保持语言和研究内容不变。
+
+## 条目详情页
+
+卡片链接到固定的 `entries/<id>/` 页面。详情页说明研究问题、方法、公开证据、停止条件和下一步需要的证据，
+并链接到完整文档。关闭 JavaScript 后仍可阅读英文内容，嵌套页面也支持语言和外观切换。
+`random-strategies.catalog.v1` 新增可选的本地化字段 `method`、`public_evidence` 和 `stop_condition`。
+旧条目缺少这些字段时显示尚未说明。

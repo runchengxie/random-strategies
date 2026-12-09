@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>$entry_title · Random Strategies</title>
+  <script src="../../theme.js"></script>
+  <link rel="stylesheet" href="../../styles.css">
+  <script src="../../app.js" type="module"></script>
+</head>
+<body data-root="../../" data-entry-id="$entry_id">
+  <header class="topbar wrap">
+    <a class="brand" href="../../"><span class="brand-icon" aria-hidden="true">rs</span> Random Strategies</a>
+    <nav aria-label="Main navigation">
+      <a data-i18n="source" href="https://github.com/runchengxie/random-strategies">$source</a>
+      <label class="theme-control"><span data-i18n="theme">$theme</span><select id="theme"><option value="system">$theme_system</option><option value="light">$theme_light</option><option value="dark">$theme_dark</option></select></label>
+      <button id="language" type="button" aria-label="Switch language">简体中文</button>
+    </nav>
+  </header>
+  <main class="wrap entry-page">
+    <section class="hero">
+      <a href="../../" data-i18n="back">$back</a>
+      <p class="id">$entry_id</p>
+      <h1 data-entry-field="title">$entry_title</h1>
+      <p class="lead" data-entry-field="summary">$entry_summary</p>
+      <span class="tag stage" id="entry-stage">$entry_stage</span>
+      <p class="scope" id="entry-evidence">$entry_evidence</p>
+    </section>
+    <p id="notice" role="status" data-fallback="$detail_error" hidden></p>
+    $sections
+    <p><a id="entry-docs" data-i18n="full_method" href="$entry_docs">$full_method</a></p>
+  </main>
+  <footer class="wrap"><p data-i18n="footer">$footer</p><a id="guide" data-i18n="guide" href="https://github.com/runchengxie/random-strategies/blob/main/docs/research.md">$guide</a></footer>
+</body>
+</html>

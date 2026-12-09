@@ -2,9 +2,36 @@
   "id": "fixed-filter-v1",
   "topic": "return_signals",
   "stage": "synthetic_verified",
-  "title": {"en": "Intraday-winner exclusion", "zh-CN": "排除近期日内涨幅较高的股票"},
-  "summary": {"en": "Compare an unchanged reversal basket with cash and refill exclusions.", "zh-CN": "比较原有反转篮子与保留现金、补足持仓的排除版本。"},
-  "question": {"en": "Does the exclusion add information beyond the original ranking?", "zh-CN": "排除条件是否为原有排序提供额外信息？"},
-  "next_step": {"en": "Evaluate explicit orders, costs and delayed exits before an account claim.", "zh-CN": "先核对订单、费用和延迟退出，再评价账户表现。"},
-  "docs": {"en": "docs/contracts.md", "zh-CN": "docs/contracts.zh-CN.md"}
+  "title": {
+    "en": "Intraday-winner exclusion",
+    "zh-CN": "排除近期日内涨幅较高的股票"
+  },
+  "summary": {
+    "en": "Compare an unchanged reversal basket with cash and refill exclusions.",
+    "zh-CN": "比较原有反转篮子与保留现金、补足持仓的排除版本。"
+  },
+  "question": {
+    "en": "Does the exclusion add information beyond the original ranking?",
+    "zh-CN": "排除条件是否为原有排序提供额外信息？"
+  },
+  "next_step": {
+    "en": "Evaluate explicit orders, costs and delayed exits before an account claim.",
+    "zh-CN": "先核对订单、费用和延迟退出，再评价账户表现。"
+  },
+  "docs": {
+    "en": "docs/contracts.md",
+    "zh-CN": "docs/contracts.zh-CN.md"
+  },
+  "method": {
+    "en": "Rank total reversal, exclude the highest past intraday-return quintile, then compare cash retention and basket refill using the same observations.",
+    "zh-CN": "按总收益反转排序，排除过去日内涨幅最高的五分组，在共同样本上比较保留现金和补足持仓。"
+  },
+  "public_evidence": {
+    "en": "The public runner has deterministic synthetic tests for weights, missing prices and execution flags. It provides no market-performance validation.",
+    "zh-CN": "公开运行器已用合成数据检验权重、缺失报价和执行标记，尚未验证市场表现。"
+  },
+  "stop_condition": {
+    "en": "Stop advancing a performance claim if results depend on missing-price removal, inconsistent samples or unavailable execution. Retain the failed comparison.",
+    "zh-CN": "若结果依赖删除缺失报价、使用不同样本或无法完成的交易，停止推进收益结论，保留失败的比较。"
+  }
 }
