@@ -29,6 +29,7 @@ prices and execution-risk counts. Outputs are price-reference diagnostics, not a
 Use your own external CSV with `--input` instead of `--demo`.
 [Input and output contracts](docs/contracts.md) describe the required fields.
 [Research workflow](docs/research.md) explains evidence, privacy and experiment records.
+[Experiment index](docs/experiments/index.md) lists protocols, evidence stages and open questions.
 [Development and CI](docs/development.md) lists validation commands and limits.
 
 Raw conversations, source identities, images, private market data and real research results
