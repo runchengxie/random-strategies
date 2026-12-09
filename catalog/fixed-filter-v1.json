@@ -1,0 +1,10 @@
+{
+  "id": "fixed-filter-v1",
+  "topic": "return_signals",
+  "stage": "synthetic_verified",
+  "title": {"en": "Intraday-winner exclusion", "zh-CN": "排除近期日内涨幅较高的股票"},
+  "summary": {"en": "Compare an unchanged reversal basket with cash and refill exclusions.", "zh-CN": "比较原有反转篮子与保留现金、补足持仓的排除版本。"},
+  "question": {"en": "Does the exclusion add information beyond the original ranking?", "zh-CN": "排除条件是否为原有排序提供额外信息？"},
+  "next_step": {"en": "Evaluate explicit orders, costs and delayed exits before an account claim.", "zh-CN": "先核对订单、费用和延迟退出，再评价账户表现。"},
+  "docs": {"en": "docs/contracts.md", "zh-CN": "docs/contracts.zh-CN.md"}
+}

@@ -14,3 +14,10 @@ Validate with `uv run --locked ruff check .`, `uv run --locked ruff format --che
 and `uv run --locked python -m unittest discover -s tests -v`.
 Use synthetic CLI integration tests for the end-to-end entry point.
 English documents are authoritative; keep their zh-CN companions aligned.
+
+Public catalog facts belong in `catalog/*.json`; UI translations belong in `site/locales.json`.
+Keep stable IDs and evidence semantics identical across locales. The Pages workflow may publish
+only the catalog builder's explicit asset directory, never a source checkout or private task tree.
+Validate the default catalog build as well as tests before publication.
+For catalog frontend changes, run `node --test tests/catalog-core.test.mjs` and
+`node --check site/app.js` with Node.js 24. No npm install is required.

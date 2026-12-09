@@ -1,0 +1,54 @@
+{
+  "en": {
+    "catalog": "Research catalog",
+    "intro": "Independent quantitative experiments, with explicit questions and evidence stages.",
+    "scope": "Stages describe public artifacts. Private market results are not published here.",
+    "browse": "Browse the research",
+    "search": "Search questions or methods",
+    "topic": "Topic",
+    "stage": "Evidence stage",
+    "all": "All",
+    "entries": "entries",
+    "question": "Research question",
+    "next": "Next evidence needed",
+    "read": "Read the method",
+    "empty": "No entries match these filters.",
+    "error": "Interactive filters are unavailable. The English catalog is shown below.",
+    "source": "Source repository",
+    "guide": "Research workflow",
+    "footer": "Research diagnostics. Account performance has not been established.",
+    "topics": {"return_signals": "Return signals", "liquidity": "Liquidity", "fundamentals": "Fundamentals"},
+    "stages": {"synthetic_verified": "Synthetic checks", "protocol": "Protocol", "data_readiness": "Data readiness"},
+    "stage_details": {
+      "synthetic_verified": "Public code and synthetic tests are available. This does not validate market alpha.",
+      "protocol": "A method is documented. No runner or market evidence is published here.",
+      "data_readiness": "Data requirements are documented. No strategy is implemented here."
+    }
+  },
+  "zh-CN": {
+    "catalog": "研究目录",
+    "intro": "独立定义量化实验，写清研究问题和证据阶段。",
+    "scope": "阶段说明公开产物。私有行情结果不在这里发布。",
+    "browse": "浏览研究条目",
+    "search": "搜索问题或方法",
+    "topic": "主题",
+    "stage": "证据阶段",
+    "all": "全部",
+    "entries": "个条目",
+    "question": "研究问题",
+    "next": "下一步需要的证据",
+    "read": "查看方法",
+    "empty": "没有符合筛选条件的条目。",
+    "error": "交互筛选暂不可用，下方仍可阅读英文目录。",
+    "source": "源码仓库",
+    "guide": "研究流程",
+    "footer": "当前产物用于研究诊断，尚未确认账户业绩。",
+    "topics": {"return_signals": "收益信号", "liquidity": "流动性", "fundamentals": "基本面"},
+    "stages": {"synthetic_verified": "合成检查", "protocol": "检验方案", "data_readiness": "数据准备"},
+    "stage_details": {
+      "synthetic_verified": "已提供公开代码和合成测试，尚未证明市场收益。",
+      "protocol": "已记录检验方法，尚未在这里提供运行器或市场证据。",
+      "data_readiness": "已记录数据要求，尚未在这里实现策略。"
+    }
+  }
+}

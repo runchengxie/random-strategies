@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An independent quantitative research catalog with explicit evidence stages.">
+  <title>Random Strategies · Research catalog</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" type="module"></script>
+</head>
+<body>
+  <header class="topbar wrap">
+    <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">rs</span> Random Strategies</a>
+    <nav aria-label="Main navigation">
+      <a data-i18n="source" href="https://github.com/runchengxie/random-strategies">$source</a>
+      <button id="language" type="button" aria-label="Switch language">简体中文</button>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="hero">
+      <p class="eyebrow">RANDOM STRATEGIES / CATALOG</p>
+      <h1 data-i18n="catalog">$catalog</h1>
+      <p class="lead" data-i18n="intro">$intro</p>
+      <p class="scope" data-i18n="scope">$scope</p>
+    </section>
+    <section aria-labelledby="browse-heading">
+      <div class="section-head"><h2 id="browse-heading" data-i18n="browse">$browse</h2><p id="count" aria-live="polite">$count entries</p></div>
+      <form class="filters" role="search" onsubmit="return false">
+        <label><span data-i18n="search">$search</span><input id="query" type="search" autocomplete="off" disabled></label>
+        <label><span data-i18n="topic">$topic</span><select id="topic" disabled></select></label>
+        <label><span data-i18n="stage">$stage</span><select id="stage" disabled></select></label>
+      </form>
+      <p id="notice" role="status" data-fallback="$error" hidden></p>
+      <div class="cards" id="cards">$cards</div>
+    </section>
+  </main>
+  <footer class="wrap"><p data-i18n="footer">$footer</p><a id="guide" data-i18n="guide" href="https://github.com/runchengxie/random-strategies/blob/main/docs/research.md">$guide</a></footer>
+</body>
+</html>
