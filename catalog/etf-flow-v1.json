@@ -1,0 +1,37 @@
+{
+  "id": "etf-flow-v1",
+  "topic": "liquidity",
+  "stage": "data_readiness",
+  "title": {
+    "en": "ETF flows and premiums",
+    "zh-CN": "ETF 资金流与折溢价"
+  },
+  "summary": {
+    "en": "Separate share creation activity, market trading and aligned price/NAV premiums.",
+    "zh-CN": "分别核对份额申赎、场内交易和时点对齐的价格与净值溢价。"
+  },
+  "question": {
+    "en": "Do flows or premiums contain information beyond recent prices and underlying exposures?",
+    "zh-CN": "资金流或溢价能否提供近期价格与底层暴露之外的信息？"
+  },
+  "next_step": {
+    "en": "Locate historical shares and aligned NAV/IOPV with units and availability times.",
+    "zh-CN": "先找到历史份额及对齐的净值或 IOPV，核对单位与可得时间。"
+  },
+  "docs": {
+    "en": "docs/experiments/etf-flows.md",
+    "zh-CN": "docs/experiments/etf-flows.zh-CN.md"
+  },
+  "method": {
+    "en": "Audit shares, split adjustments and valuation clocks before declaring flow or premium tests.",
+    "zh-CN": "先核对份额、拆分调整与估值时点，再定义资金流或溢价检验。"
+  },
+  "public_evidence": {
+    "en": "The public document defines requirements and a protocol. No runner or market result is published for this direction.",
+    "zh-CN": "公开文档说明数据要求和检验方案，这个方向尚未提供公开运行器或市场结果。"
+  },
+  "stop_condition": {
+    "en": "Pause flow tests without shares and premium tests without aligned NAV/IOPV.",
+    "zh-CN": "缺少份额时暂停资金流检验，缺少对齐净值或 IOPV 时暂停溢价检验。"
+  }
+}
