@@ -1,0 +1,37 @@
+{
+  "id": "quality-value-v1",
+  "topic": "fundamentals",
+  "stage": "protocol",
+  "title": {
+    "en": "Earnings improvement and valuation",
+    "zh-CN": "盈利改善与估值"
+  },
+  "summary": {
+    "en": "Compare earnings changes within comparable valuation, sector and size groups.",
+    "zh-CN": "在估值、行业和市值相近的样本中比较盈利变化。"
+  },
+  "question": {
+    "en": "Does improving performance add information beyond cheapness?",
+    "zh-CN": "盈利改善能否在便宜程度之外提供额外信息？"
+  },
+  "next_step": {
+    "en": "Audit comparable report coverage and observation clocks before future-return tests.",
+    "zh-CN": "先核对可比财报覆盖和观察时点，再检验未来收益。"
+  },
+  "docs": {
+    "en": "docs/experiments/quality-value.md",
+    "zh-CN": "docs/experiments/quality-value.zh-CN.md"
+  },
+  "method": {
+    "en": "Align report periods and vintages, then compare improvement and valuation as separate dimensions.",
+    "zh-CN": "先对齐报告期和版本，再分别比较盈利改善与估值。"
+  },
+  "public_evidence": {
+    "en": "The public document defines requirements and a protocol. No runner or market result is published for this direction.",
+    "zh-CN": "公开文档说明数据要求和检验方案，这个方向尚未提供公开运行器或市场结果。"
+  },
+  "stop_condition": {
+    "en": "Pause return tests when comparable reports are sparse or historical availability is unsupported.",
+    "zh-CN": "可比报告过少或历史可得时间缺乏依据时，暂停收益检验。"
+  }
+}

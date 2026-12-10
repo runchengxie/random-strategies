@@ -1,0 +1,37 @@
+{
+  "id": "reversal-context-v1",
+  "topic": "return_signals",
+  "stage": "protocol",
+  "title": {
+    "en": "Reversal across activity states",
+    "zh-CN": "不同交易活跃状态下的反转"
+  },
+  "summary": {
+    "en": "Compare the same fixed exclusion increment across predeclared activity states.",
+    "zh-CN": "在提前定义的交易活跃状态中比较同一固定排除条件的增量。"
+  },
+  "question": {
+    "en": "Does the increment differ directly between states after exposure comparisons?",
+    "zh-CN": "比较暴露后，排除条件的增量在不同状态间是否存在直接差异？"
+  },
+  "next_step": {
+    "en": "Freeze states, preserve missing dates and test the direct interaction.",
+    "zh-CN": "固定状态，保留缺失日期，并检验状态间的直接差异。"
+  },
+  "docs": {
+    "en": "docs/experiments/reversal-context.md",
+    "zh-CN": "docs/experiments/reversal-context.zh-CN.md"
+  },
+  "method": {
+    "en": "Define activity from lagged baselines and retain each state baseline, missing mark and comparison.",
+    "zh-CN": "用滞后基准定义活跃度，保留各状态基线、缺失报价和全部比较。"
+  },
+  "public_evidence": {
+    "en": "The public document defines requirements and a protocol. No runner or market result is published for this direction.",
+    "zh-CN": "公开文档说明数据要求和检验方案，这个方向尚未提供公开运行器或市场结果。"
+  },
+  "stop_condition": {
+    "en": "Pause adoption when direct state contrasts are unstable or coverage is inadequate.",
+    "zh-CN": "状态间直接差异不稳定或覆盖不足时，暂停采用该条件。"
+  }
+}

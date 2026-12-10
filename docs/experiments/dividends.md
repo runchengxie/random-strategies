@@ -23,3 +23,16 @@ Sampled schemas cannot certify full history. Record any newer retained vintage s
 version actually consumed; do not upgrade an alias merely to complete an audit. Missing vintage or
 payment semantics should limit the evidence claim rather than be filled with assumed dates.
 This is a readiness checklist, not an implemented dividend strategy.
+
+## Cash-flow quality and payout coverage
+
+Operating cash flow divided by positive consolidated net income is a cash-conversion proxy;
+dividing by positive revenue gives cash-flow margin. Match report periods, consolidation scope
+and currency units. Record negative denominators and missing data. These describe earnings quality
+and do not measure common-share dividend coverage.
+
+Actual coverage requires the correct shareholder cash amount and payment period. Combined cash-flow
+fields for dividends, profit distributions and interest can include debt service and minority
+distributions. Do not use them as common-share payouts without a verified decomposition. Annual
+and interim dividends can refer to different earnings periods; keep stages and payments separate.
+A descriptive cash-quality audit can proceed before payout or return tests with its limited claim explicit.
