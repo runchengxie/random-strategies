@@ -17,7 +17,7 @@ contemporaneous executable premium. Cross-border funds need explicit FX and holi
 Attribute price-return versus NAV-return differences separately.
 
 Inventory actual files, schemas, revisions, date coverage and lags. API documentation cannot
-establish local permission or complete history. Tushare's [share contract](https://tushare.pro/document/2?doc_id=207)
+establish local permission or complete history. The [ETF share contract](https://tushare.pro/document/2?doc_id=207)
 uses ten-thousand units; its [NAV contract](https://tushare.pro/document/2?doc_id=119) distinguishes
 NAV date from announcement date. Verify access requirements when acquiring data. This project
 does not acquire these datasets automatically.

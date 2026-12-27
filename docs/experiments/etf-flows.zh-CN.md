@@ -14,7 +14,7 @@
 价格收益与净值收益的差异也需单独归因。
 
 先清点实际文件，核对 schema、修订、日期覆盖和更新滞后。接口文档不能证明本地有权限或历史完整。
-Tushare 的[份额契约](https://tushare.pro/document/2?doc_id=207)以万份为单位，
+[ETF 份额契约](https://tushare.pro/document/2?doc_id=207)以万份为单位，
 [净值契约](https://tushare.pro/document/2?doc_id=119)分别提供净值日期与公告日期。
 采集时仍需核实权限要求，本项目不自动获取这些数据。
 
