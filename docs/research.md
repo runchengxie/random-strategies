@@ -23,3 +23,12 @@ alone is insufficient. Public CI receives no private inputs, source mappings or 
 The current fixed-filter experiment is a diagnostic. A future strategy evaluation would need a
 portfolio benchmark, cash/share ledger, costs, unavailable orders and delayed exits. Record the
 actual tested provider/consumer revisions when integrating with external systems.
+
+## What belongs here
+
+A protocol can be public before a test. A completed private test can stay private.
+Keep one study record with the original research owner across all stages. Use a stable
+public ID for the shareable specification. Record any mapping on the private side.
+For each release, review the method, synthetic fixtures, citations and evidence labels
+individually. Publish only reviewed material. Reproduce the public example without
+access to any private system. Existing private evidence stays at its original location.
