@@ -6,6 +6,8 @@ Independent quantitative research experiments, with reproducible synthetic examp
 Ideas may start in conversations, papers or observations. Each experiment defines its own
 hypothesis and records its assumptions before examining results.
 
+Use this repository to share independently specified methods, test fixtures and public evidence. Keep the full study history with its research owner, including ideas still under review and rejected variants. See the [publication boundary](docs/research.md).
+
 Browse the [research catalog](https://runchengxie.github.io/random-strategies/) or its
 [source entries](catalog/README.md). Each entry shows its question, public evidence stage
 and next evidence requirement.
